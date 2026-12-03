@@ -28,7 +28,11 @@ See [`docs/BUSINESS_MODEL.md`](docs/BUSINESS_MODEL.md).
 
 ## Status
 
-Plan locked; **build as needed**.
+**Aimlake Cloud (managed):** live in Client Space at `app.aimlake.com/aivas-tasks` with REST API (`/api/tasks/`), Agent MCP, and Bookings/Calendar prep-task sync.
+
+**Self-hosted OSS monorepo:** plan locked; **build as needed** for the standalone FastAPI/dashboard stack in this repo.
+
+**Mobile:** [`../aivas-tasks-mobile`](../aivas-tasks-mobile) — store **AIVAS Tasks**, home screen **Tasks** (`com.aimlake.aivas.tasks`).
 
 - [`docs/PLAN.md`](docs/PLAN.md)
 - [`docs/API.md`](docs/API.md)
